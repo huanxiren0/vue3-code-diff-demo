@@ -1,0 +1,40 @@
+[{
+        pathInfo:"/loulan/app/nginx.conf",
+        parentPath:"/loulan/app",
+        operator:"admin",
+        createTime:"2019-07-05 09:07:07",
+        updateTime:"2019-07-05 09:07:07",
+        delFlag:0
+    },
+    {
+        pathInfo:"/loulan/config/database.yml",
+        parentPath:"/loulan/config",
+        operator:"admin",
+        createTime:"2019-07-06 10:15:32",
+        updateTime:"2019-07-06 10:15:32",
+        delFlag:0
+    },
+    {
+        pathInfo:"/loulan/scripts/startup.sh",
+        parentPath:"/loulan/scripts",
+        operator:"developer",
+        createTime:"2019-07-07 14:22:18",
+        updateTime:"2019-07-07 14:22:18",
+        delFlag:0
+    },
+    {
+        pathInfo:"/loulan/docs/readme.md",
+        parentPath:"/loulan/docs",
+        operator:"manager",
+        createTime:"2019-07-08 16:45:05",
+        updateTime:"2019-07-08 16:45:05",
+        delFlag:0
+    },
+    {
+        pathInfo:"/loulan/logs/app.log",
+        parentPath:"/loulan/logs",
+        operator:"admin",
+        createTime:"2019-07-09 08:30:12",
+        updateTime:"2019-07-09 08:30:12",
+        delFlag:0
+    }]
